@@ -227,41 +227,6 @@
     counts.forEach(function (c) { cIO.observe(c); });
   }
 
-  /* ---------- hero: enquadramento "ao vivo" em volta do Bruno ---------- */
-  var heroEl = document.querySelector('.hero');
-  if (heroEl) {
-    var lfHTML = '<i class="lf__c lf__c--tl"></i><i class="lf__c lf__c--tr"></i><i class="lf__c lf__c--bl"></i><i class="lf__c lf__c--br"></i>' +
-      '<span class="lf__meta">Sáb · 23/01 · 9h</span>';
-    var mkLf = function (cls) { var d = document.createElement('div'); d.className = 'lf ' + cls; d.setAttribute('aria-hidden', 'true'); d.innerHTML = lfHTML; return d; };
-    var lfDesk = mkLf('lf--desk');
-    heroEl.appendChild(lfDesk);
-    var ph = document.querySelector('.hero__photo');
-    var lfMob = null;
-    if (ph) { lfMob = mkLf('lf--mob'); ph.appendChild(lfMob); }
-    // posiciona sobre o Bruno: foto 2560x1440, altura = altura da hero, ancorada à direita com -110px
-    var placeLf = function () {
-      var H = heroEl.offsetHeight, Wh = heroEl.offsetWidth, W = H * 2560 / 1440;
-      var x0 = Wh + 110 - W, k = W / 2560;
-      lfDesk.style.left = (x0 + 1330 * k) + 'px';
-      lfDesk.style.top = (90 / 1440 * H) + 'px';
-      lfDesk.style.width = (880 * k) + 'px';
-      lfDesk.style.height = ((1000 - 90) / 1440 * H) + 'px';
-      // celular: mesma conta sobre o quadro da foto (cover, posição 68% horizontal)
-      if (lfMob && ph.offsetWidth) {
-        var w = ph.offsetWidth, h = ph.offsetHeight, sc = Math.max(w / 2560, h / 1440);
-        var ox = (w - 2560 * sc) * 0.68, oy = (h - 1440 * sc) * 0.30;
-        var L = Math.max(ox + 1330 * sc, 6), R = Math.min(ox + 2210 * sc, w - 6);
-        var T = Math.max(oy + 90 * sc, 6), B = Math.min(oy + 1000 * sc, h - 6);
-        lfMob.style.inset = 'auto';
-        lfMob.style.left = L + 'px'; lfMob.style.top = T + 'px';
-        lfMob.style.width = (R - L) + 'px'; lfMob.style.height = (B - T) + 'px';
-      }
-    };
-    placeLf();
-    window.addEventListener('resize', placeLf);
-    window.addEventListener('load', placeLf);
-  }
-
   /* ---------- CTA final: brasas subindo ---------- */
   var emb = document.querySelector('.final__embers');
   if (emb && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
