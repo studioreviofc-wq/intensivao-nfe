@@ -2028,3 +2028,12 @@ body{font-size:17px}
   .hero__title{max-width:62vw}
   .hero__lead{max-width:52vw}
 }
+
+/* ==========================================================
+   BARRA FIXA MOBILE/TABLET v4: só "Lote 0 por R$ 47" + contagem (mais baixa)
+   ========================================================== */
+@media (max-width:899px){
+  .topbar__lote .topbar__urg,.topbar__tail,.topbar .btn.btn--sm{display:none!important}
+  .topbar__in{gap:7px;padding:9px 14px 10px}
+}
+@media (max-width:899px){:root{--topbar-h:104px}}
