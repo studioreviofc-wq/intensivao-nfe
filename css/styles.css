@@ -2055,3 +2055,17 @@ body{font-size:17px}
   .hero{padding-top:calc(17.7vw - 24px)}
   .hero__lead{max-width:52vw}
 }
+
+/* logotipo ainda maior (desktop um pouco mais que o celular) */
+.hero__logo,.hero__logo + .hero__title::before{width:clamp(240px,25vw,370px)}
+@media (max-width:899px){
+  .hero__logo,.hero__logo + .hero__title::before{width:min(256px,68vw)}
+  .hero{padding-top:calc(24.7vw - 30px)}
+}
+@media (min-width:600px) and (max-width:899px){
+  .hero{padding-top:calc(17.7vw - 30px)}
+}
+@media (max-width:599px){
+  .hero__logo,.hero__logo + .hero__title::before{width:min(240px,calc(69vw - 20px))}
+  .hero{padding-top:calc(24.7vw - 28px)}
+}
