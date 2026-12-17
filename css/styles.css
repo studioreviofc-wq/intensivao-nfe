@@ -1994,3 +1994,37 @@ body{font-size:17px}
 .abar--sal s{background:#E5354F}
 .alens{color:#141A3A;background:rgba(255,255,255,.92);box-shadow:inset 0 0 0 2px #E0680C,0 6px 16px -6px rgba(224,104,12,.5)}
 .adiff{background:#FDE7EA;color:#C8243D;box-shadow:inset 0 0 0 1px rgba(229,53,79,.45)}
+
+/* ==========================================================
+   HERO: imagens novas por dispositivo
+   desktop 2000x1125 | tablet 1500x2000 (olhos y≈265) | mobile 923x2000 (olhos y≈228)
+   ========================================================== */
+@media (min-width:900px){
+  .hero{background:
+      linear-gradient(90deg,var(--bg) 0%,rgba(11,15,36,.55) 30%,rgba(11,15,36,0) 52%),
+      linear-gradient(0deg,var(--bg) 0%,rgba(11,15,36,0) 22%),
+      linear-gradient(90deg,var(--bg) var(--hx),rgba(11,15,36,0) calc(var(--hx) + 220px)),
+      linear-gradient(90deg,rgba(11,15,36,0) calc(var(--hx) + var(--hw) - 260px),var(--bg) calc(var(--hx) + var(--hw) - 2px)),
+      url("../img/hero-desktop.webp") var(--hx) bottom/auto 100% no-repeat,
+      var(--bg)}
+}
+@media (max-width:899px){
+  .hero{background:
+      linear-gradient(0deg,var(--bg) 38%,rgba(11,15,36,.82) 56%,rgba(11,15,36,.35) 70%,rgba(11,15,36,0) 80%),
+      linear-gradient(90deg,rgba(11,15,36,.55) 0%,rgba(11,15,36,0) 60%),
+      url("../img/hero-mobile.webp") center top/100% auto no-repeat,
+      var(--bg)}
+}
+@media (min-width:600px) and (max-width:899px){
+  .hero{background:
+      linear-gradient(0deg,var(--bg) 30%,rgba(11,15,36,.8) 48%,rgba(11,15,36,.3) 62%,rgba(11,15,36,0) 72%),
+      linear-gradient(90deg,rgba(11,15,36,.6) 0%,rgba(11,15,36,0) 55%),
+      url("../img/hero-tablet.webp") center top/100% auto no-repeat,
+      var(--bg);
+    padding-top:calc(17.7vw - 20px)}
+}
+/* tablet: texto não passa por cima do rosto do Bruno */
+@media (min-width:600px) and (max-width:899px){
+  .hero__title{max-width:62vw}
+  .hero__lead{max-width:52vw}
+}
