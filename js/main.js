@@ -234,8 +234,8 @@
       if (window.innerWidth < 900) { heroBg.style.removeProperty('--hx'); heroBg.style.removeProperty('--hw'); return; }
       var H = heroBg.offsetHeight, W = H * 2560 / 1440, k = W / 2560;
       var copyR = heroCopy.getBoundingClientRect().right - heroBg.getBoundingClientRect().left;
-      // cabeça do Bruno (x 1750 na foto) a ~260px do fim do texto
-      var hx = copyR + 260 - 1750 * k;
+      // cabeça do Bruno (x 1750 na foto) a ~400px do fim do texto
+      var hx = copyR + 400 - 1750 * k;
       // nunca deixa o rosto passar da borda direita
       hx = Math.min(hx, heroBg.offsetWidth - 1990 * k);
       heroBg.style.setProperty('--hx', hx.toFixed(1) + 'px');
