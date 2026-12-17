@@ -1967,3 +1967,30 @@ body{font-size:17px}
       url("../img/fundo_desktop_4.webp") var(--hx) bottom/auto 100% no-repeat,
       var(--bg)}
 }
+
+/* ==========================================================
+   JANELAS DA ROTA (NF-e / nota.xml / apuração): versão white
+   ========================================================== */
+.rfig,.route-steps--cards .rfig{background:#FBFAF6;color:#3A4062;
+  box-shadow:0 0 0 1px rgba(255,255,255,.6),0 18px 40px -18px rgba(0,0,0,.65)}
+.rfig__top{border-bottom-color:#E7E4DA;background:#F3F1EA}
+.rfig__top b{color:#141A3A}
+.rfig__top .lc{color:#E0680C}
+.rfig__dots i{background:#D6D3C8}
+/* NF-e */
+.nrow span{color:#2A3052}
+.nrow i{background:#E6E8F0}
+.nrow i::after{background:#1FA85A;opacity:.9}
+.nrow em{background:#DDF5E7;color:#13894A}
+.nscan{background:rgba(245,130,13,.1);box-shadow:inset 0 0 0 1px rgba(224,104,12,.45)}
+/* nota.xml */
+.xl{color:#2D4FB8}
+.xl--c{color:#8A8FA8}
+.xl em{color:#13894A}
+.xscan{background:rgba(245,130,13,.1);box-shadow:inset 0 0 0 1px rgba(224,104,12,.45)}
+/* apuração */
+.arow span{color:#2A3052}
+.abar{background:#C9CEDF}
+.abar--sal s{background:#E5354F}
+.alens{color:#141A3A;background:rgba(255,255,255,.92);box-shadow:inset 0 0 0 2px #E0680C,0 6px 16px -6px rgba(224,104,12,.5)}
+.adiff{background:#FDE7EA;color:#C8243D;box-shadow:inset 0 0 0 1px rgba(229,53,79,.45)}
