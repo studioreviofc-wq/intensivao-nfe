@@ -2037,3 +2037,21 @@ body{font-size:17px}
   .topbar__in{gap:7px;padding:9px 14px 10px}
 }
 @media (max-width:899px){:root{--topbar-h:104px}}
+
+/* ==========================================================
+   HIERARQUIA DA 1ª DOBRA: logo maior > H1 (-4px) > lead (+2px)
+   ========================================================== */
+.hero__logo{width:clamp(200px,22vw,300px)}
+.hero__logo + .hero__title::before{width:clamp(200px,22vw,300px)}
+.hero__title{font-size:clamp(34px,8.4vw,58px)}
+.hero__lead{font-size:clamp(18px,1.9vw,21px)}
+@media (max-width:899px){
+  .hero__logo{width:206px}
+  .hero__logo + .hero__title::before{width:206px}
+  .hero__lead{font-size:20px;max-width:320px}
+  .hero{padding-top:calc(24.7vw - 24px)}
+}
+@media (min-width:600px) and (max-width:899px){
+  .hero{padding-top:calc(17.7vw - 24px)}
+  .hero__lead{max-width:52vw}
+}
