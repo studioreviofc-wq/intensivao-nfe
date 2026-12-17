@@ -1953,3 +1953,17 @@ body{font-size:17px}
 /* hero sem transição de entrada: tudo aparece pronto */
 .js .hero .h-in,.js .hero .h-img,.js .hero .rv{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}
 .bio__photo picture{display:contents}
+
+/* ==========================================================
+   HERO DESKTOP: foto ancorada ao bloco de copy (JS define --hx/--hw)
+   cabeça do Bruno sempre ~260px depois do fim do texto, em qualquer largura;
+   se sobrar espaço à direita da foto, ela se funde no navy
+   ========================================================== */
+@media (min-width:900px){
+  .hero{--hx:calc(100% + 110px - 1600px);--hw:1600px;background:
+      linear-gradient(90deg,var(--bg) 0%,rgba(11,15,36,.55) 30%,rgba(11,15,36,0) 52%),
+      linear-gradient(0deg,var(--bg) 0%,rgba(11,15,36,0) 22%),
+      linear-gradient(90deg,rgba(11,15,36,0) calc(var(--hx) + var(--hw) - 260px),var(--bg) calc(var(--hx) + var(--hw) - 2px)),
+      url("../img/fundo_desktop_4.webp") var(--hx) bottom/auto 100% no-repeat,
+      var(--bg)}
+}
