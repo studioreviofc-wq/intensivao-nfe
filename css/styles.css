@@ -1764,20 +1764,20 @@ body{font-size:17px}
   .hero{background:
       linear-gradient(90deg,var(--bg) 0%,rgba(11,15,36,.55) 30%,rgba(11,15,36,0) 52%),
       linear-gradient(0deg,var(--bg) 0%,rgba(11,15,36,0) 22%),
-      url("../img/fundo_desktop_4.webp") right center/cover no-repeat,
+      url("https://academiaelitefiscal.com.br/wp-content/uploads/2026/12/hero-desktop.webp") right center/cover no-repeat,
       var(--bg)}
   .hero__media{visibility:hidden}
 }
 /* celular: mesma foto dentro do quadro, enquadrada no Bruno */
 @media (max-width:899px){
-  .hero__photo{background:url("../img/fundo_desktop_4.webp") 68% 30%/cover no-repeat}
+  .hero__photo{background:url("https://academiaelitefiscal.com.br/wp-content/uploads/2026/12/hero-desktop.webp") 68% 30%/cover no-repeat}
   .hero__arc{display:none}
 }
 @media (min-width:900px){
   .hero{background:
       linear-gradient(90deg,var(--bg) 0%,rgba(11,15,36,.55) 30%,rgba(11,15,36,0) 52%),
       linear-gradient(0deg,var(--bg) 0%,rgba(11,15,36,0) 22%),
-      url("../img/fundo_desktop_4.webp") right -110px bottom/auto 100% no-repeat,
+      url("https://academiaelitefiscal.com.br/wp-content/uploads/2026/12/hero-desktop.webp") right -110px bottom/auto 100% no-repeat,
       var(--bg)}
 }
 
@@ -1882,7 +1882,7 @@ body{font-size:17px}
 @media (max-width:899px){
   .hero{background:
       linear-gradient(90deg,rgba(11,15,36,.55) 0%,rgba(11,15,36,0) 60%),
-      url("../img/fundo_mobile.webp") center top/100% auto no-repeat,
+      url("https://academiaelitefiscal.com.br/wp-content/uploads/2026/12/hero-mobile.webp") center top/100% auto no-repeat,
       var(--bg);
     padding-top:calc(24.7vw - 20px)}
   .hero__media{display:none}
@@ -1909,7 +1909,7 @@ body{font-size:17px}
   .hero{background:
       linear-gradient(0deg,var(--bg) 38%,rgba(11,15,36,.82) 56%,rgba(11,15,36,.35) 70%,rgba(11,15,36,0) 80%),
       linear-gradient(90deg,rgba(11,15,36,.55) 0%,rgba(11,15,36,0) 60%),
-      url("../img/fundo_mobile.webp") center top/100% auto no-repeat,
+      url("https://academiaelitefiscal.com.br/wp-content/uploads/2026/12/hero-mobile.webp") center top/100% auto no-repeat,
       var(--bg)}
 }
 /* linha entre logo e H1 com a largura do logo, alinhada à esquerda */
@@ -1964,7 +1964,7 @@ body{font-size:17px}
       linear-gradient(90deg,var(--bg) 0%,rgba(11,15,36,.55) 30%,rgba(11,15,36,0) 52%),
       linear-gradient(0deg,var(--bg) 0%,rgba(11,15,36,0) 22%),
       linear-gradient(90deg,rgba(11,15,36,0) calc(var(--hx) + var(--hw) - 260px),var(--bg) calc(var(--hx) + var(--hw) - 2px)),
-      url("../img/fundo_desktop_4.webp") var(--hx) bottom/auto 100% no-repeat,
+      url("https://academiaelitefiscal.com.br/wp-content/uploads/2026/12/hero-desktop.webp") var(--hx) bottom/auto 100% no-repeat,
       var(--bg)}
 }
 
@@ -2005,21 +2005,21 @@ body{font-size:17px}
       linear-gradient(0deg,var(--bg) 0%,rgba(11,15,36,0) 22%),
       linear-gradient(90deg,var(--bg) var(--hx),rgba(11,15,36,0) calc(var(--hx) + 220px)),
       linear-gradient(90deg,rgba(11,15,36,0) calc(var(--hx) + var(--hw) - 260px),var(--bg) calc(var(--hx) + var(--hw) - 2px)),
-      url("../img/hero-desktop.webp") var(--hx) bottom/auto 100% no-repeat,
+      url("https://academiaelitefiscal.com.br/wp-content/uploads/2026/12/hero-desktop.webp") var(--hx) bottom/auto 100% no-repeat,
       var(--bg)}
 }
 @media (max-width:899px){
   .hero{background:
       linear-gradient(0deg,var(--bg) 38%,rgba(11,15,36,.82) 56%,rgba(11,15,36,.35) 70%,rgba(11,15,36,0) 80%),
       linear-gradient(90deg,rgba(11,15,36,.55) 0%,rgba(11,15,36,0) 60%),
-      url("../img/hero-mobile.webp") center top/100% auto no-repeat,
+      url("https://academiaelitefiscal.com.br/wp-content/uploads/2026/12/hero-mobile.webp") center top/100% auto no-repeat,
       var(--bg)}
 }
 @media (min-width:600px) and (max-width:899px){
   .hero{background:
       linear-gradient(0deg,var(--bg) 30%,rgba(11,15,36,.8) 48%,rgba(11,15,36,.3) 62%,rgba(11,15,36,0) 72%),
       linear-gradient(90deg,rgba(11,15,36,.6) 0%,rgba(11,15,36,0) 55%),
-      url("../img/hero-tablet.webp") center top/100% auto no-repeat,
+      url("https://academiaelitefiscal.com.br/wp-content/uploads/2026/12/hero-tablet.webp") center top/100% auto no-repeat,
       var(--bg);
     padding-top:calc(17.7vw - 20px)}
 }
