@@ -19,6 +19,5 @@ window.LP_CONFIG = {
   },
 
   // Link do checkout. Vazio = os botões levam para a seção #oferta.
-  // PENDENTE: colar aqui o link real de pagamento.
-  checkoutUrl: ''
+  checkoutUrl: 'https://pay.hubla.com.br/xZG3oOrIsqAdxNhc474P'
 };
