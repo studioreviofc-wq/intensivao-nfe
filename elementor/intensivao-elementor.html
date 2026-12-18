@@ -1864,6 +1864,20 @@ html {scroll-behavior:smooth}
 #ien .hero__logo, #ien .hero__logo + .hero__title::before {width:min(240px,calc(69vw - 20px))}
 #ien .hero {padding-top:calc(24.7vw - 28px)}
 }
+#ien .sup {margin-top:28px;display:flex;flex-direction:column;align-items:flex-start;gap:18px;padding:24px 26px;background:#fff;border:1px solid var(--rule-ink);border-radius:16px;box-shadow:0 14px 34px -24px rgba(12,17,24,.35);max-width:420px}
+#ien .sup__t {margin:0;font-size:19px;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+#ien .sup__s {margin:6px 0 0;font-size:15px;color:var(--ink-2)}
+#ien .sup__btn {display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:12px;background:#22A559;color:#fff;font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 10px 24px -12px rgba(34,165,89,.7);transition:background .25s var(--ease),transform .25s var(--ease),box-shadow .25s var(--ease)}
+#ien .sup__btn .lc {width:19px;height:19px}
+#ien .sup__btn:hover, #ien .sup__btn:focus-visible {background:#1C9150;transform:translateY(-2px);box-shadow:0 14px 28px -12px rgba(34,165,89,.8)}
+@media (max-width:599px) {
+#ien .sup {max-width:none;padding:22px 20px}
+#ien .sup__btn {width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce) {
+#ien .sup__btn {transition:none}
+#ien .sup__btn:hover {transform:none}
+}
 </style>
 
 <div id="ien" class="js">
@@ -2325,6 +2339,13 @@ html {scroll-behavior:smooth}
   <div class="wrap faq__grid">
     <div class="faq__head">
       <h2 class="h2 h2--ink rv" data-a="up">Ficou com <span class="hl">alguma dúvida?</span></h2>
+      <div class="sup rv" data-a="up">
+        <div class="sup__txt">
+          <p class="sup__t">Ficou com alguma dúvida?</p>
+          <p class="sup__s">Fale com o nosso suporte no WhatsApp.</p>
+        </div>
+        <a class="sup__btn" href="https://wa.me/5585997196635?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20do%20Intensiv%C3%A3o%20NF-e%2C%20NFS-e%20e%20Apura%C3%A7%C3%A3o%20Assistida%20na%20Pr%C3%A1tica%20%2823%2F01%29%20e%20tenho%20uma%20d%C3%BAvida" target="_blank" rel="noopener"><svg class="lc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Falar no WhatsApp</a>
+      </div>
     </div>
     <div class="acc">
       <div class="acc__i">
